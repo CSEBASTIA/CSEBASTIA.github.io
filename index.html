@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - Carlos Sebastian</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .project-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card h3 {
+            margin-bottom: 10px;
+        }
+        .tech-tags {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+        .links {
+            text-align: center;
+            margin-top: 50px;
+        }
+        a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+        a:hover {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Carlos Sebastian Mendoza</h1>
+            <p class="subtitle">Desarrollador en Formación | Estudiante de TI</p>
+        </header>
+
+        <section class="projects">
+            <div class="project-card">
+                <h3>📱 Proyecto 1</h3>
+                <p>Descripción de tu primer proyecto</p>
+                <div class="tech-tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">React</span>
+                </div>
+                <a href="#" style="display: inline-block; margin-top: 10px;">Ver proyecto →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>🎮 Proyecto 2</h3>
+                <p>Descripción de tu segundo proyecto</p>
+                <div class="tech-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">SQL</span>
+                </div>
+                <a href="#" style="display: inline-block; margin-top: 10px;">Ver proyecto →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>🚀 Proyecto 3</h3>
+                <p>Descripción de tu tercer proyecto</p>
+                <div class="tech-tags">
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">Node.js</span>
+                </div>
+                <a href="#" style="display: inline-block; margin-top: 10px;">Ver proyecto →</a>
+            </div>
+        </section>
+
+        <div class="links">
+            <a href="https://github.com/CSEBASTIA">GitHub</a>
+            <a href="https://linkedin.com/in/tuusuario">LinkedIn</a>
+            <a href="mailto:tu-email@example.com">Email</a>
+        </div>
+    </div>
+</body>
+</html>
